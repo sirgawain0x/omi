@@ -71,9 +71,9 @@ mypy-extensions==1.0.0
 numpy==1.26.4
 onnxruntime==1.19.0
 openai==2.38.0
-orjson==3.11.6
+orjson==3.13.0
 packaging==24.2
-pillow==12.3.0
+pillow==13.0.0
 pinecone==7.3.0
 pinecone-plugin-interface==0.0.7
 posthog==3.5.2
